@@ -2,11 +2,11 @@
   {
     "case_id": "t2v-0001",
     "dimension": [
-      "Human_Identity"
+      "Human_Anatomy"
     ],
-    "prompt_input": "一个男人正在做瑜伽",
-    "prompt_eval_en": "A man is doing yoga.",
-    "prompt_display": "一个男人正在做瑜伽",
+    "prompt_input": "A man is running.",
+    "prompt_eval_en": "A man is running.",
+    "prompt_display": "一个男人正在跑步",
     "sample_index": 0,
     "seed": 2100001,
     "duration": 10,
@@ -18,12 +18,12 @@
   {
     "case_id": "t2v-0002",
     "dimension": [
-      "Human_Identity"
+      "Human_Anatomy"
     ],
-    "prompt_input": "一个男人正在做瑜伽",
-    "prompt_eval_en": "A man is doing yoga.",
-    "prompt_display": "一个男人正在做瑜伽",
-    "sample_index": 1,
+    "prompt_input": "A man is doing gymnastics.",
+    "prompt_eval_en": "A man is doing gymnastics.",
+    "prompt_display": "一个男人正在做体操",
+    "sample_index": 0,
     "seed": 2100002,
     "duration": 10,
     "fps": 25,
@@ -34,12 +34,12 @@
   {
     "case_id": "t2v-0003",
     "dimension": [
-      "Human_Identity"
+      "Human_Anatomy"
     ],
-    "prompt_input": "一个男人正在做瑜伽",
-    "prompt_eval_en": "A man is doing yoga.",
-    "prompt_display": "一个男人正在做瑜伽",
-    "sample_index": 2,
+    "prompt_input": "A man is walking.",
+    "prompt_eval_en": "A man is walking.",
+    "prompt_display": "一个男人正在走路",
+    "sample_index": 0,
     "seed": 2100003,
     "duration": 10,
     "fps": 25,
@@ -50,11 +50,11 @@
   {
     "case_id": "t2v-0004",
     "dimension": [
-      "Human_Identity"
+      "Human_Anatomy"
     ],
-    "prompt_input": "一个男人正在打篮球",
-    "prompt_eval_en": "A man is playing basketball.",
-    "prompt_display": "一个男人正在打篮球",
+    "prompt_input": "A woman is running.",
+    "prompt_eval_en": "A woman is running.",
+    "prompt_display": "一个女人正在跑步",
     "sample_index": 0,
     "seed": 2100004,
     "duration": 10,
@@ -66,12 +66,12 @@
   {
     "case_id": "t2v-0005",
     "dimension": [
-      "Human_Identity"
+      "Human_Anatomy"
     ],
-    "prompt_input": "一个男人正在打篮球",
-    "prompt_eval_en": "A man is playing basketball.",
-    "prompt_display": "一个男人正在打篮球",
-    "sample_index": 1,
+    "prompt_input": "people are walking.",
+    "prompt_eval_en": "people are walking.",
+    "prompt_display": "一群人正在走路",
+    "sample_index": 0,
     "seed": 2100005,
     "duration": 10,
     "fps": 25,
@@ -84,10 +84,10 @@
     "dimension": [
       "Human_Identity"
     ],
-    "prompt_input": "一个男人正在打篮球",
-    "prompt_eval_en": "A man is playing basketball.",
-    "prompt_display": "一个男人正在打篮球",
-    "sample_index": 2,
+    "prompt_input": "A man is doing yoga.",
+    "prompt_eval_en": "A man is doing yoga.",
+    "prompt_display": "一个男人正在做瑜伽",
+    "sample_index": 0,
     "seed": 2100006,
     "duration": 10,
     "fps": 25,
@@ -100,9 +100,9 @@
     "dimension": [
       "Human_Identity"
     ],
-    "prompt_input": "一个人正在喝水，突然这个人开始擦窗户",
-    "prompt_eval_en": "A person is drinking a glass of water, then they suddenly start cleaning the windows.",
-    "prompt_display": "一个人正在喝水，突然这个人开始擦窗户",
+    "prompt_input": "A man is playing basketball.",
+    "prompt_eval_en": "A man is playing basketball.",
+    "prompt_display": "一个男人正在打篮球",
     "sample_index": 0,
     "seed": 2100007,
     "duration": 10,
@@ -116,10 +116,10 @@
     "dimension": [
       "Human_Identity"
     ],
-    "prompt_input": "一个人正在喝水，突然这个人开始擦窗户",
-    "prompt_eval_en": "A person is drinking a glass of water, then they suddenly start cleaning the windows.",
-    "prompt_display": "一个人正在喝水，突然这个人开始擦窗户",
-    "sample_index": 1,
+    "prompt_input": "A person is reading a book, then they suddenly start folding laundry.",
+    "prompt_eval_en": "A person is reading a book, then they suddenly start folding laundry.",
+    "prompt_display": "一个人正在看书，突然这个人开始折叠衣物",
+    "sample_index": 0,
     "seed": 2100008,
     "duration": 10,
     "fps": 25,
@@ -132,10 +132,10 @@
     "dimension": [
       "Human_Identity"
     ],
-    "prompt_input": "一个人正在喝水，突然这个人开始擦窗户",
-    "prompt_eval_en": "A person is drinking a glass of water, then they suddenly start cleaning the windows.",
-    "prompt_display": "一个人正在喝水，突然这个人开始擦窗户",
-    "sample_index": 2,
+    "prompt_input": "A person is sitting at a desk, then they suddenly get up and start doing push-ups.",
+    "prompt_eval_en": "A person is sitting at a desk, then they suddenly get up and start doing push-ups.",
+    "prompt_display": "一个人正坐在桌子旁，突然这个人站起来开始做俯卧撑",
+    "sample_index": 0,
     "seed": 2100009,
     "duration": 10,
     "fps": 25,
@@ -148,9 +148,9 @@
     "dimension": [
       "Human_Identity"
     ],
-    "prompt_input": "一个人正坐在桌子旁，突然这个人站起来开始做俯卧撑",
-    "prompt_eval_en": "A person is sitting at a desk, then they suddenly get up and start doing push-ups.",
-    "prompt_display": "一个人正坐在桌子旁，突然这个人站起来开始做俯卧撑",
+    "prompt_input": "A person is reading a magazine, then they suddenly get up and start organizing the closet.",
+    "prompt_eval_en": "A person is reading a magazine, then they suddenly get up and start organizing the closet.",
+    "prompt_display": "一个人正在看杂志，突然这个人起身开始整理衣柜",
     "sample_index": 0,
     "seed": 2100010,
     "duration": 10,
@@ -162,12 +162,12 @@
   {
     "case_id": "t2v-0011",
     "dimension": [
-      "Human_Identity"
+      "Composition"
     ],
-    "prompt_input": "一个人正坐在桌子旁，突然这个人站起来开始做俯卧撑",
-    "prompt_eval_en": "A person is sitting at a desk, then they suddenly get up and start doing push-ups.",
-    "prompt_display": "一个人正坐在桌子旁，突然这个人站起来开始做俯卧撑",
-    "sample_index": 1,
+    "prompt_input": "A lion with the wings of an eagle, soaring through the sky with majestic ease.",
+    "prompt_eval_en": "A lion with the wings of an eagle, soaring through the sky with majestic ease.",
+    "prompt_display": "一只长着鹰翼的狮子，以雄伟的姿态在天空中翱翔",
+    "sample_index": 0,
     "seed": 2100011,
     "duration": 10,
     "fps": 25,
@@ -178,12 +178,12 @@
   {
     "case_id": "t2v-0012",
     "dimension": [
-      "Human_Identity"
+      "Composition"
     ],
-    "prompt_input": "一个人正坐在桌子旁，突然这个人站起来开始做俯卧撑",
-    "prompt_eval_en": "A person is sitting at a desk, then they suddenly get up and start doing push-ups.",
-    "prompt_display": "一个人正坐在桌子旁，突然这个人站起来开始做俯卧撑",
-    "sample_index": 2,
+    "prompt_input": "A giraffe with the scales of a fish, able to glide smoothly through the water.",
+    "prompt_eval_en": "A giraffe with the scales of a fish, able to glide smoothly through the water.",
+    "prompt_display": "一只长颈鹿拥有鱼鳞，能够在水中顺畅滑行",
+    "sample_index": 0,
     "seed": 2100012,
     "duration": 10,
     "fps": 25,
@@ -194,11 +194,11 @@
   {
     "case_id": "t2v-0013",
     "dimension": [
-      "Human_Identity"
+      "Composition"
     ],
-    "prompt_input": "一个人正在看杂志，突然这个人起身开始整理衣柜",
-    "prompt_eval_en": "A person is reading a magazine, then they suddenly get up and start organizing the closet.",
-    "prompt_display": "一个人正在看杂志，突然这个人起身开始整理衣柜",
+    "prompt_input": "A wolf with the body of a horse, galloping across a vast plains with wild abandon.",
+    "prompt_eval_en": "A wolf with the body of a horse, galloping across a vast plains with wild abandon.",
+    "prompt_display": "一匹拥有马身体的狼，狂野地驰骋在广袤的平原上",
     "sample_index": 0,
     "seed": 2100013,
     "duration": 10,
@@ -210,12 +210,12 @@
   {
     "case_id": "t2v-0014",
     "dimension": [
-      "Human_Identity"
+      "Composition"
     ],
-    "prompt_input": "一个人正在看杂志，突然这个人起身开始整理衣柜",
-    "prompt_eval_en": "A person is reading a magazine, then they suddenly get up and start organizing the closet.",
-    "prompt_display": "一个人正在看杂志，突然这个人起身开始整理衣柜",
-    "sample_index": 1,
+    "prompt_input": "A bear with the antlers of a deer, roaming the forest with a regal presence.",
+    "prompt_eval_en": "A bear with the antlers of a deer, roaming the forest with a regal presence.",
+    "prompt_display": "一只长着鹿角的熊，以威严的姿态在森林中漫步",
+    "sample_index": 0,
     "seed": 2100014,
     "duration": 10,
     "fps": 25,
@@ -226,12 +226,12 @@
   {
     "case_id": "t2v-0015",
     "dimension": [
-      "Human_Identity"
+      "Composition"
     ],
-    "prompt_input": "一个人正在看杂志，突然这个人起身开始整理衣柜",
-    "prompt_eval_en": "A person is reading a magazine, then they suddenly get up and start organizing the closet.",
-    "prompt_display": "一个人正在看杂志，突然这个人起身开始整理衣柜",
-    "sample_index": 2,
+    "prompt_input": "A cheetah with the shell of a tortoise, moving quickly but with a protective outer layer.",
+    "prompt_eval_en": "A cheetah with the shell of a tortoise, moving quickly but with a protective outer layer.",
+    "prompt_display": "一只带有乌龟壳的猎豹，快速移动但有保护性的外壳",
+    "sample_index": 0,
     "seed": 2100015,
     "duration": 10,
     "fps": 25,
@@ -242,11 +242,11 @@
   {
     "case_id": "t2v-0016",
     "dimension": [
-      "Mechanics"
+      "Human_Interaction"
     ],
-    "prompt_input": "一把金属勺子被轻轻地放在一个盛满水的杯子上",
-    "prompt_eval_en": "A metal spoon is gently placed on the surface of a glass of water.",
-    "prompt_display": "一把金属勺子被轻轻地放在一个盛满水的杯子上",
+    "prompt_input": "One person places a chair for another to sit in.",
+    "prompt_eval_en": "One person places a chair for another to sit in.",
+    "prompt_display": "一个人为另一个人放了一把椅子让他坐下",
     "sample_index": 0,
     "seed": 2100016,
     "duration": 10,
@@ -258,12 +258,12 @@
   {
     "case_id": "t2v-0017",
     "dimension": [
-      "Mechanics"
+      "Human_Interaction"
     ],
-    "prompt_input": "一把金属勺子被轻轻地放在一个盛满水的杯子上",
-    "prompt_eval_en": "A metal spoon is gently placed on the surface of a glass of water.",
-    "prompt_display": "一把金属勺子被轻轻地放在一个盛满水的杯子上",
-    "sample_index": 1,
+    "prompt_input": "One person passes a ball to another.",
+    "prompt_eval_en": "One person passes a ball to another.",
+    "prompt_display": "一个人把球传给另一个人",
+    "sample_index": 0,
     "seed": 2100017,
     "duration": 10,
     "fps": 25,
@@ -274,12 +274,12 @@
   {
     "case_id": "t2v-0018",
     "dimension": [
-      "Mechanics"
+      "Human_Interaction"
     ],
-    "prompt_input": "一把金属勺子被轻轻地放在一个盛满水的杯子上",
-    "prompt_eval_en": "A metal spoon is gently placed on the surface of a glass of water.",
-    "prompt_display": "一把金属勺子被轻轻地放在一个盛满水的杯子上",
-    "sample_index": 2,
+    "prompt_input": "Two people shake hands.",
+    "prompt_eval_en": "Two people shake hands.",
+    "prompt_display": "两个人在握手",
+    "sample_index": 0,
     "seed": 2100018,
     "duration": 10,
     "fps": 25,
@@ -290,11 +290,11 @@
   {
     "case_id": "t2v-0019",
     "dimension": [
-      "Mechanics"
+      "Human_Interaction"
     ],
-    "prompt_input": "一个湿海绵在两只手之间被压缩的延时摄影，压力迅速增加",
-    "prompt_eval_en": "A timelapse of a wet sponge being compressed between two hands, with the pressure increasing rapidly.",
-    "prompt_display": "一个湿海绵在两只手之间被压缩的延时摄影，压力迅速增加",
+    "prompt_input": "One person ties the shoelaces of another person.",
+    "prompt_eval_en": "One person ties the shoelaces of another person.",
+    "prompt_display": "一个人为另一个人系鞋带",
     "sample_index": 0,
     "seed": 2100019,
     "duration": 10,
@@ -306,12 +306,12 @@
   {
     "case_id": "t2v-0020",
     "dimension": [
-      "Mechanics"
+      "Human_Interaction"
     ],
-    "prompt_input": "一个湿海绵在两只手之间被压缩的延时摄影，压力迅速增加",
-    "prompt_eval_en": "A timelapse of a wet sponge being compressed between two hands, with the pressure increasing rapidly.",
-    "prompt_display": "一个湿海绵在两只手之间被压缩的延时摄影，压力迅速增加",
-    "sample_index": 1,
+    "prompt_input": "One person opens the door for another person.",
+    "prompt_eval_en": "One person opens the door for another person.",
+    "prompt_display": "一个人为另一个人开门",
+    "sample_index": 0,
     "seed": 2100020,
     "duration": 10,
     "fps": 25,
@@ -322,12 +322,12 @@
   {
     "case_id": "t2v-0021",
     "dimension": [
-      "Mechanics"
+      "Human_Interaction"
     ],
-    "prompt_input": "一个湿海绵在两只手之间被压缩的延时摄影，压力迅速增加",
-    "prompt_eval_en": "A timelapse of a wet sponge being compressed between two hands, with the pressure increasing rapidly.",
-    "prompt_display": "一个湿海绵在两只手之间被压缩的延时摄影，压力迅速增加",
-    "sample_index": 2,
+    "prompt_input": "Two people exchange a book.",
+    "prompt_eval_en": "Two people exchange a book.",
+    "prompt_display": "两个人交换了一本书",
+    "sample_index": 0,
     "seed": 2100021,
     "duration": 10,
     "fps": 25,
@@ -338,11 +338,11 @@
   {
     "case_id": "t2v-0022",
     "dimension": [
-      "Mechanics"
+      "Human_Interaction"
     ],
-    "prompt_input": "一个尖锐的物体慢慢地压入一个柔软气球的表面，尖端逐渐陷入橡胶中",
-    "prompt_eval_en": "A sharp object slowly presses into the surface of a soft balloon, with the point gradually sinking into the rubber.",
-    "prompt_display": "一个尖锐的物体慢慢地压入一个柔软气球的表面，尖端逐渐陷入橡胶中",
+    "prompt_input": "One person puts a coat on another person.",
+    "prompt_eval_en": "One person puts a coat on another person.",
+    "prompt_display": "一个人给另一个人穿上外套",
     "sample_index": 0,
     "seed": 2100022,
     "duration": 10,
@@ -354,12 +354,12 @@
   {
     "case_id": "t2v-0023",
     "dimension": [
-      "Mechanics"
+      "Dynamic_Spatial_Relationship"
     ],
-    "prompt_input": "一个尖锐的物体慢慢地压入一个柔软气球的表面，尖端逐渐陷入橡胶中",
-    "prompt_eval_en": "A sharp object slowly presses into the surface of a soft balloon, with the point gradually sinking into the rubber.",
-    "prompt_display": "一个尖锐的物体慢慢地压入一个柔软气球的表面，尖端逐渐陷入橡胶中",
-    "sample_index": 1,
+    "prompt_input": "A dog is on the left of a table, then the dog runs to the front of the table.",
+    "prompt_eval_en": "A dog is on the left of a table, then the dog runs to the front of the table.",
+    "prompt_display": "一只狗在一张桌子左边，然后这只狗跑到了桌子前面",
+    "sample_index": 0,
     "seed": 2100023,
     "duration": 10,
     "fps": 25,
@@ -370,12 +370,12 @@
   {
     "case_id": "t2v-0024",
     "dimension": [
-      "Mechanics"
+      "Dynamic_Spatial_Relationship"
     ],
-    "prompt_input": "一个尖锐的物体慢慢地压入一个柔软气球的表面，尖端逐渐陷入橡胶中",
-    "prompt_eval_en": "A sharp object slowly presses into the surface of a soft balloon, with the point gradually sinking into the rubber.",
-    "prompt_display": "一个尖锐的物体慢慢地压入一个柔软气球的表面，尖端逐渐陷入橡胶中",
-    "sample_index": 2,
+    "prompt_input": "A dog is on the left of a sofa, then the dog runs to the front of the sofa.",
+    "prompt_eval_en": "A dog is on the left of a sofa, then the dog runs to the front of the sofa.",
+    "prompt_display": "一只狗在一张沙发左边，然后这只狗跑到了沙发前面",
+    "sample_index": 0,
     "seed": 2100024,
     "duration": 10,
     "fps": 25,
@@ -386,11 +386,11 @@
   {
     "case_id": "t2v-0025",
     "dimension": [
-      "Mechanics"
+      "Dynamic_Spatial_Relationship"
     ],
-    "prompt_input": "一个弹力橡胶球被用力滚向墙壁，碰撞后反弹",
-    "prompt_eval_en": "A bouncing rubber ball is rolled forcefully towards a wall, with its dynamic bounce captured as it rebounds off the surface.",
-    "prompt_display": "一个弹力橡胶球被用力滚向墙壁，碰撞后反弹",
+    "prompt_input": "A dog is on the right of a sofa, then the dog runs to the front of the sofa.",
+    "prompt_eval_en": "A dog is on the right of a sofa, then the dog runs to the front of the sofa.",
+    "prompt_display": "一只狗在一张沙发右边，然后这只狗跑到了沙发前面",
     "sample_index": 0,
     "seed": 2100025,
     "duration": 10,
@@ -402,12 +402,12 @@
   {
     "case_id": "t2v-0026",
     "dimension": [
-      "Mechanics"
+      "Dynamic_Spatial_Relationship"
     ],
-    "prompt_input": "一个弹力橡胶球被用力滚向墙壁，碰撞后反弹",
-    "prompt_eval_en": "A bouncing rubber ball is rolled forcefully towards a wall, with its dynamic bounce captured as it rebounds off the surface.",
-    "prompt_display": "一个弹力橡胶球被用力滚向墙壁，碰撞后反弹",
-    "sample_index": 1,
+    "prompt_input": "A dog is on the right of a rock, then the dog runs to the left of the rock.",
+    "prompt_eval_en": "A dog is on the right of a rock, then the dog runs to the left of the rock.",
+    "prompt_display": "一只狗在一块岩石右边，然后这只狗跑到了岩石左边",
+    "sample_index": 0,
     "seed": 2100026,
     "duration": 10,
     "fps": 25,
@@ -418,12 +418,12 @@
   {
     "case_id": "t2v-0027",
     "dimension": [
-      "Mechanics"
+      "Dynamic_Spatial_Relationship"
     ],
-    "prompt_input": "一个弹力橡胶球被用力滚向墙壁，碰撞后反弹",
-    "prompt_eval_en": "A bouncing rubber ball is rolled forcefully towards a wall, with its dynamic bounce captured as it rebounds off the surface.",
-    "prompt_display": "一个弹力橡胶球被用力滚向墙壁，碰撞后反弹",
-    "sample_index": 2,
+    "prompt_input": "A dog is behind a chair, then the dog runs to the right of the chair.",
+    "prompt_eval_en": "A dog is behind a chair, then the dog runs to the right of the chair.",
+    "prompt_display": "一只狗在一张椅子后面，然后这只狗跑到了椅子右边",
+    "sample_index": 0,
     "seed": 2100027,
     "duration": 10,
     "fps": 25,
@@ -434,11 +434,11 @@
   {
     "case_id": "t2v-0028",
     "dimension": [
-      "Mechanics"
+      "Complex_Landscape"
     ],
-    "prompt_input": "一滴水沿着光滑的铝片边缘滑下，保持球形下落",
-    "prompt_eval_en": "A water droplet slides down the edge of a smooth sheet of aluminum, maintaining its spherical form",
-    "prompt_display": "一滴水沿着光滑的铝片边缘滑下，保持球形下落",
+    "prompt_input": "The camera starts at the top of the forest, where thick morning mist drifts between the treetops, with sunlight filtering through the leaves and casting dappled spots of light, the air fresh and moist. As the camera slowly moves downward, dewdrops glisten on the leaves, a gentle breeze rustling the leaves, making a soft, soothing sound. The camera moves along a woodland path, occasionally capturing a squirrel leaping between trees, its agile figure darting across the branches. The shot continues, eventually arriving at a tranquil lake. The surface of the water is like a mirror, reflecting the towering trees and distant mountains. In the distance, a heron takes off from the lakeshore, breaking the stillness of the water, ripples forming as the bird skims the surface. The camera follows its flight and gradually pulls back, showing the entire serene beauty of the lake.",
+    "prompt_eval_en": "The camera starts at the top of the forest, where thick morning mist drifts between the treetops, with sunlight filtering through the leaves and casting dappled spots of light, the air fresh and moist. As the camera slowly moves downward, dewdrops glisten on the leaves, a gentle breeze rustling the leaves, making a soft, soothing sound. The camera moves along a woodland path, occasionally capturing a squirrel leaping between trees, its agile figure darting across the branches. The shot continues, eventually arriving at a tranquil lake. The surface of the water is like a mirror, reflecting the towering trees and distant mountains. In the distance, a heron takes off from the lakeshore, breaking the stillness of the water, ripples forming as the bird skims the surface. The camera follows its flight and gradually pulls back, showing the entire serene beauty of the lake.",
+    "prompt_display": "镜头从森林的上方开始，浓密的晨雾在树梢间飘荡，阳光透过树叶洒下斑驳的光点，空气清新湿润。随着镜头缓缓向下移动，露珠在叶子上闪闪发光，微风轻拂树叶，发出柔和、舒缓的声音。镜头沿着林间小路移动，偶尔捕捉到松鼠在树间跳跃，灵活的身影在树枝间穿梭。镜头继续前行，最终来到一个宁静的湖泊。湖面如镜，倒映着高耸的树木和远处的山峦。远处，一只苍鹭从湖岸起飞，打破了水面的宁静，随着鸟儿掠过水面，涟漪渐渐扩散。镜头跟随其飞行，逐渐拉远，展现出湖泊的整个宁静之美",
     "sample_index": 0,
     "seed": 2100028,
     "duration": 10,
@@ -450,12 +450,12 @@
   {
     "case_id": "t2v-0029",
     "dimension": [
-      "Mechanics"
+      "Complex_Landscape"
     ],
-    "prompt_input": "一滴水沿着光滑的铝片边缘滑下，保持球形下落",
-    "prompt_eval_en": "A water droplet slides down the edge of a smooth sheet of aluminum, maintaining its spherical form",
-    "prompt_display": "一滴水沿着光滑的铝片边缘滑下，保持球形下落",
-    "sample_index": 1,
+    "prompt_input": "The scene opens in the vast desert, with the camera angled low over the sand, fine grains drifting in the gentle breeze, the undulating dunes in the distance bathed in a faint orange glow. As the camera moves forward, the outlines of the dunes become clearer, and the early morning sky begins to glow with warm hues, transitioning the desert from deep brown to golden yellow. The scene cuts to the top of a dune, where the camera follows a caravan of camels making their way across the endless desert, their bells jingling softly in the wind. The first rays of the sun break through the gaps between the dunes, casting golden light on the sand, as the desert comes to life, glowing in the morning's embrace. Finally, the camera pulls back, revealing the vast expanse of the desert merging with the horizon, the sun climbing higher, illuminating the entire landscape in a mystical, warm glow.",
+    "prompt_eval_en": "The scene opens in the vast desert, with the camera angled low over the sand, fine grains drifting in the gentle breeze, the undulating dunes in the distance bathed in a faint orange glow. As the camera moves forward, the outlines of the dunes become clearer, and the early morning sky begins to glow with warm hues, transitioning the desert from deep brown to golden yellow. The scene cuts to the top of a dune, where the camera follows a caravan of camels making their way across the endless desert, their bells jingling softly in the wind. The first rays of the sun break through the gaps between the dunes, casting golden light on the sand, as the desert comes to life, glowing in the morning's embrace. Finally, the camera pulls back, revealing the vast expanse of the desert merging with the horizon, the sun climbing higher, illuminating the entire landscape in a mystical, warm glow.",
+    "prompt_display": "画面在广袤的沙漠中展开，镜头低角度俯视沙地，细沙在微风中飘动，远处起伏的沙丘沐浴在淡淡的橙色光晕中。随着镜头向前推进，沙丘的轮廓变得更加清晰，清晨的天空开始泛出温暖的色调，将沙漠从深棕色逐渐转变为金黄色。画面切换到沙丘顶端，镜头跟随一队骆驼商队穿越无尽的沙漠，铃铛在风中轻轻作响。第一缕阳光穿过沙丘间的缝隙，洒下金色的光芒，沙漠在晨光的拥抱中焕发活力。最后，镜头拉远，展现出沙漠与地平线相接的辽阔景象，太阳升得更高，将整个景观笼罩在神秘而温暖的光辉中",
+    "sample_index": 0,
     "seed": 2100029,
     "duration": 10,
     "fps": 25,
@@ -466,12 +466,12 @@
   {
     "case_id": "t2v-0030",
     "dimension": [
-      "Mechanics"
+      "Complex_Landscape"
     ],
-    "prompt_input": "一滴水沿着光滑的铝片边缘滑下，保持球形下落",
-    "prompt_eval_en": "A water droplet slides down the edge of a smooth sheet of aluminum, maintaining its spherical form",
-    "prompt_display": "一滴水沿着光滑的铝片边缘滑下，保持球形下落",
-    "sample_index": 2,
+    "prompt_input": "The camera begins in a vast grassland, where the lush green grass sways gently in the breeze, the air fresh, and the soft rustling of the leaves fills the space. As the camera moves forward, the grass turns from a vibrant green to golden hues, sunlight pouring over the land, the textures of the grass becoming more pronounced in the play of light and shadow. In the distance, a herd of cattle grazes peacefully. Their figures become clearer as the camera moves closer, occasionally lifting their heads and gazing into the distance. The scene shifts to a lakeshore, where the lake reflects the sky, grasslands, and distant mountains, the water clear and calm, with gentle ripples created by the breeze. Finally, the camera pulls back, following the herd as they move off into the distance, the vastness of the grassland merging with the expansive sky, creating a feeling of peaceful openness.",
+    "prompt_eval_en": "The camera begins in a vast grassland, where the lush green grass sways gently in the breeze, the air fresh, and the soft rustling of the leaves fills the space. As the camera moves forward, the grass turns from a vibrant green to golden hues, sunlight pouring over the land, the textures of the grass becoming more pronounced in the play of light and shadow. In the distance, a herd of cattle grazes peacefully. Their figures become clearer as the camera moves closer, occasionally lifting their heads and gazing into the distance. The scene shifts to a lakeshore, where the lake reflects the sky, grasslands, and distant mountains, the water clear and calm, with gentle ripples created by the breeze. Finally, the camera pulls back, following the herd as they move off into the distance, the vastness of the grassland merging with the expansive sky, creating a feeling of peaceful openness.",
+    "prompt_display": "镜头开始于一片广阔的草原，郁郁葱葱的绿草在微风中轻轻摇曳，空气清新，树叶的轻轻沙沙声充满了空间。随着镜头向前推进，草地从生机勃勃的绿色变为金色，阳光洒在大地上，光影交错中草地的纹理更加明显。远处，一群牛在安静地吃草。随着镜头的靠近，它们的身影变得更加清晰，偶尔抬起头，凝视远方。画面转向湖岸，湖面倒映着天空、草原和远山，水面清澈平静，微风带来轻柔的涟漪。最后，镜头拉远，跟随牛群向远方移动，辽阔的草原与广阔的天空融为一体，营造出一种宁静开阔的感觉",
+    "sample_index": 0,
     "seed": 2100030,
     "duration": 10,
     "fps": 25,
@@ -482,11 +482,11 @@
   {
     "case_id": "t2v-0031",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Complex_Landscape"
     ],
-    "prompt_input": "一个人正坐在沙发上，突然这个人站起来开始扫地",
-    "prompt_eval_en": "A person is sitting on the couch, then suddenly they get up and start sweeping the floor.",
-    "prompt_display": "一个人正坐在沙发上，突然这个人站起来开始扫地",
+    "prompt_input": "The camera starts at a tranquil coastline, where the waves gently crash against the rocks, the salty sea breeze fills the air, and the atmosphere feels fresh and alive. As the camera moves forward, the surface of the water glistens with golden light from the setting sun, the sound of the waves becoming more distinct as the tide retreats, revealing a moist sandy shore. The scene shifts to the beach, where a few seagulls peck at the sand, occasionally flying up and breaking the stillness of the sky. The sun slowly sinks below the horizon, painting the sky in vibrant shades of orange and red, as the golden light on the water fades, and the waves begin to intensify. Finally, the camera pulls back, and the entire coastline fades into twilight, with the sea and sky blending together in a serene, solitary embrace.",
+    "prompt_eval_en": "The camera starts at a tranquil coastline, where the waves gently crash against the rocks, the salty sea breeze fills the air, and the atmosphere feels fresh and alive. As the camera moves forward, the surface of the water glistens with golden light from the setting sun, the sound of the waves becoming more distinct as the tide retreats, revealing a moist sandy shore. The scene shifts to the beach, where a few seagulls peck at the sand, occasionally flying up and breaking the stillness of the sky. The sun slowly sinks below the horizon, painting the sky in vibrant shades of orange and red, as the golden light on the water fades, and the waves begin to intensify. Finally, the camera pulls back, and the entire coastline fades into twilight, with the sea and sky blending together in a serene, solitary embrace.",
+    "prompt_display": "镜头从宁静的海岸线开始，海浪轻轻拍打着岩石，咸咸的海风弥漫在空气中，整个氛围显得清新而充满活力。随着镜头向前移动，水面在落日的金色光芒中闪闪发光，随着潮水退去，海浪的声音变得更加清晰，露出湿润的沙滩。画面转向海滩，几只海鸥在沙地上啄食，偶尔飞起，打破了天空的宁静。太阳缓缓沉入地平线，将天空染成鲜艳的橙色和红色，水面上的金光逐渐消退，海浪开始变得更加汹涌。最后，镜头拉远，整个海岸线渐渐融入暮色，海洋与天空在宁静而孤独的拥抱中交融在一起",
     "sample_index": 0,
     "seed": 2100031,
     "duration": 10,
@@ -498,12 +498,12 @@
   {
     "case_id": "t2v-0032",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Complex_Landscape"
     ],
-    "prompt_input": "一个人正坐在沙发上，突然这个人站起来开始扫地",
-    "prompt_eval_en": "A person is sitting on the couch, then suddenly they get up and start sweeping the floor.",
-    "prompt_display": "一个人正坐在沙发上，突然这个人站起来开始扫地",
-    "sample_index": 1,
+    "prompt_input": "The camera moves through the vast expanse of the universe, where stars twinkle against the dark backdrop, the Milky Way arcing like a silver river across the sky. Nebulae slowly rotate in the distance, emitting an ethereal glow. The camera continues forward, entering a massive galaxy where stars and planets interlace. As the camera draws closer, a vast nebula unfolds, its clouds swirling in silent space, shades of purple and deep blue resembling a cosmic storm. Further in, a planet slowly spins in the void, its surface covered in molten volcanoes and frozen ice plains. A comet streaks across the sky, its brilliant tail illuminating the darkness. Finally, the camera pulls back, revealing the endless expanse of the universe, with galaxies suspended in the vast void between them.",
+    "prompt_eval_en": "The camera moves through the vast expanse of the universe, where stars twinkle against the dark backdrop, the Milky Way arcing like a silver river across the sky. Nebulae slowly rotate in the distance, emitting an ethereal glow. The camera continues forward, entering a massive galaxy where stars and planets interlace. As the camera draws closer, a vast nebula unfolds, its clouds swirling in silent space, shades of purple and deep blue resembling a cosmic storm. Further in, a planet slowly spins in the void, its surface covered in molten volcanoes and frozen ice plains. A comet streaks across the sky, its brilliant tail illuminating the darkness. Finally, the camera pulls back, revealing the endless expanse of the universe, with galaxies suspended in the vast void between them.",
+    "prompt_display": "镜头穿越宇宙的广袤空间，星星在黑暗的背景中闪烁，银河如同一条银色的河流横跨天空。远处的星云缓缓旋转，散发出一种飘渺的光芒。镜头继续前进，进入一个巨大的星系，星星和行星交织在一起。随着镜头的靠近，一个巨大的星云展开，它的云层在寂静的太空中旋转，紫色和深蓝色的阴影宛如一场宇宙风暴。更深入时，一颗行星在虚空中缓缓旋转，其表面覆盖着熔岩火山和冰冻的平原。一颗彗星划过天空，耀眼的尾巴照亮了黑暗。最后，镜头拉远，展现出宇宙的无尽广袤，星系悬浮在它们之间的浩瀚虚空中",
+    "sample_index": 0,
     "seed": 2100032,
     "duration": 10,
     "fps": 25,
@@ -514,12 +514,12 @@
   {
     "case_id": "t2v-0033",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Complex_Landscape"
     ],
-    "prompt_input": "一个人正坐在沙发上，突然这个人站起来开始扫地",
-    "prompt_eval_en": "A person is sitting on the couch, then suddenly they get up and start sweeping the floor.",
-    "prompt_display": "一个人正坐在沙发上，突然这个人站起来开始扫地",
-    "sample_index": 2,
+    "prompt_input": "The camera starts with an aerial view of a vibrant sea of flowers, with multicolored tulips, cherry blossoms, wisteria, and daisies interwoven, creating a beautiful tapestry. The breeze rustles the petals, and the air is filled with the fresh scent of flowers. The camera moves to a woodland path, where towering trees stretch upwards, their new leaves just budding in the springtime. A few small birds flit from branch to branch, their cheerful calls echoing through the forest. Continuing forward, the scene shifts to a serene pond, its surface like glass, reflecting the surrounding trees and sky. A few dragonflies skim across the water, occasionally flying into the frame and landing on the lush grass nearby. The camera tilts upwards, revealing sunlight filtering through the treetops, casting warm rays on the forest floor, where the shadows of the trees dance across the earth.",
+    "prompt_eval_en": "The camera starts with an aerial view of a vibrant sea of flowers, with multicolored tulips, cherry blossoms, wisteria, and daisies interwoven, creating a beautiful tapestry. The breeze rustles the petals, and the air is filled with the fresh scent of flowers. The camera moves to a woodland path, where towering trees stretch upwards, their new leaves just budding in the springtime. A few small birds flit from branch to branch, their cheerful calls echoing through the forest. Continuing forward, the scene shifts to a serene pond, its surface like glass, reflecting the surrounding trees and sky. A few dragonflies skim across the water, occasionally flying into the frame and landing on the lush grass nearby. The camera tilts upwards, revealing sunlight filtering through the treetops, casting warm rays on the forest floor, where the shadows of the trees dance across the earth.",
+    "prompt_display": "镜头开始于一片生机勃勃的花海，俯视视角，五彩缤纷的郁金香、樱花、紫藤和雏菊交织在一起，形成了一幅美丽的画卷。微风轻拂花瓣，空气中弥漫着花香的清新气息。镜头转向一条林间小径，高耸的树木向上伸展，春天的新叶刚刚萌芽。几只小鸟在树枝间飞来飞去，欢快的叫声在森林中回荡。继续向前，画面转到一个宁静的池塘，水面如镜，倒映着周围的树木和天空。几只蜻蜓掠过水面，偶尔飞入镜头，停在附近茂盛的草地上。镜头向上倾斜，阳光透过树梢洒下，温暖的光线照在森林地面上，树影在地上舞动",
+    "sample_index": 0,
     "seed": 2100033,
     "duration": 10,
     "fps": 25,
@@ -530,11 +530,11 @@
   {
     "case_id": "t2v-0034",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Complex_Landscape"
     ],
-    "prompt_input": "一只鸟在树枝上栖息，突然它飞到了地面上",
-    "prompt_eval_en": "A bird is perched on a branch, then it suddenly flies down to the ground.",
-    "prompt_display": "一只鸟在树枝上栖息，突然它飞到了地面上",
+    "prompt_input": "The camera enters a golden autumn forest, where the leaves have turned brilliant shades from gold to orange-red. A few leaves drift down with the wind. Sunlight filters through the gaps in the trees, casting dappled spots of light on the forest floor. The scene shifts to a field outside the forest, where ripe rice stalks sway in the breeze, their golden heads bowing under the weight of the grain. A few wild rabbits dart between the rows, occasionally pausing to nibble on the grass. The camera moves again to a winding stream, its water crystal clear, with a few fallen leaves floating gently on the surface. A soft breeze ripples the water, creating subtle waves. Continuing onward, the scene shifts to a hillside, where the distant mountain range is bathed in the warm light of autumn, and a village can be seen nestled at the foot of the mountains, with smoke curling from chimneys.",
+    "prompt_eval_en": "The camera enters a golden autumn forest, where the leaves have turned brilliant shades from gold to orange-red. A few leaves drift down with the wind. Sunlight filters through the gaps in the trees, casting dappled spots of light on the forest floor. The scene shifts to a field outside the forest, where ripe rice stalks sway in the breeze, their golden heads bowing under the weight of the grain. A few wild rabbits dart between the rows, occasionally pausing to nibble on the grass. The camera moves again to a winding stream, its water crystal clear, with a few fallen leaves floating gently on the surface. A soft breeze ripples the water, creating subtle waves. Continuing onward, the scene shifts to a hillside, where the distant mountain range is bathed in the warm light of autumn, and a village can be seen nestled at the foot of the mountains, with smoke curling from chimneys.",
+    "prompt_display": "镜头进入一个金色的秋季森林，树叶从金变成了绚丽的橙红色。几片树叶随风飘落。阳光透过树间的缝隙洒下斑驳的光点在森林地面上。画面转到森林外的一片田野，成熟的稻穗在微风中摇曳，金黄的穗头因谷粒的重量而低垂。几只野兔在稻田间穿梭，有时停下来啃食青草。镜头再次移动到一条蜿蜒的小溪，溪水清澈见底，几片落叶轻轻漂浮在水面上。微风拂过水面，泛起细微的波纹。继续前行，画面转到一个山坡，远处的山脉沐浴在秋天温暖的光线中，一个村庄坐落在山脚下，烟雾从烟囱中袅袅升起",
     "sample_index": 0,
     "seed": 2100034,
     "duration": 10,
@@ -546,12 +546,12 @@
   {
     "case_id": "t2v-0035",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Mechanics"
     ],
-    "prompt_input": "一只鸟在树枝上栖息，突然它飞到了地面上",
-    "prompt_eval_en": "A bird is perched on a branch, then it suddenly flies down to the ground.",
-    "prompt_display": "一只鸟在树枝上栖息，突然它飞到了地面上",
-    "sample_index": 1,
+    "prompt_input": "A metal spoon is gently placed on the surface of a glass of water.",
+    "prompt_eval_en": "A metal spoon is gently placed on the surface of a glass of water.",
+    "prompt_display": "一把金属勺子被轻轻地放在一个盛满水的杯子上",
+    "sample_index": 0,
     "seed": 2100035,
     "duration": 10,
     "fps": 25,
@@ -562,12 +562,12 @@
   {
     "case_id": "t2v-0036",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Mechanics"
     ],
-    "prompt_input": "一只鸟在树枝上栖息，突然它飞到了地面上",
-    "prompt_eval_en": "A bird is perched on a branch, then it suddenly flies down to the ground.",
-    "prompt_display": "一只鸟在树枝上栖息，突然它飞到了地面上",
-    "sample_index": 2,
+    "prompt_input": "A timelapse of a wet sponge being compressed between two hands, with the pressure increasing rapidly.",
+    "prompt_eval_en": "A timelapse of a wet sponge being compressed between two hands, with the pressure increasing rapidly.",
+    "prompt_display": "一个湿海绵在两只手之间被压缩的延时摄影，压力迅速增加",
+    "sample_index": 0,
     "seed": 2100036,
     "duration": 10,
     "fps": 25,
@@ -578,11 +578,11 @@
   {
     "case_id": "t2v-0037",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Mechanics"
     ],
-    "prompt_input": "一个人正在写电子邮件，突然这个人起身开始烤饼干",
-    "prompt_eval_en": "A person is writing an email, then they suddenly get up and start baking cookies.",
-    "prompt_display": "一个人正在写电子邮件，突然这个人起身开始烤饼干",
+    "prompt_input": "A sharp object slowly presses into the surface of a soft balloon, with the point gradually sinking into the rubber.",
+    "prompt_eval_en": "A sharp object slowly presses into the surface of a soft balloon, with the point gradually sinking into the rubber.",
+    "prompt_display": "一个尖锐的物体慢慢地压入一个柔软气球的表面，尖端逐渐陷入橡胶中",
     "sample_index": 0,
     "seed": 2100037,
     "duration": 10,
@@ -594,12 +594,12 @@
   {
     "case_id": "t2v-0038",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Mechanics"
     ],
-    "prompt_input": "一个人正在写电子邮件，突然这个人起身开始烤饼干",
-    "prompt_eval_en": "A person is writing an email, then they suddenly get up and start baking cookies.",
-    "prompt_display": "一个人正在写电子邮件，突然这个人起身开始烤饼干",
-    "sample_index": 1,
+    "prompt_input": "A bouncing rubber ball is rolled forcefully towards a wall, with its dynamic bounce captured as it rebounds off the surface.",
+    "prompt_eval_en": "A bouncing rubber ball is rolled forcefully towards a wall, with its dynamic bounce captured as it rebounds off the surface.",
+    "prompt_display": "一个弹力橡胶球被用力滚向墙壁，碰撞后反弹",
+    "sample_index": 0,
     "seed": 2100038,
     "duration": 10,
     "fps": 25,
@@ -610,12 +610,12 @@
   {
     "case_id": "t2v-0039",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Mechanics"
     ],
-    "prompt_input": "一个人正在写电子邮件，突然这个人起身开始烤饼干",
-    "prompt_eval_en": "A person is writing an email, then they suddenly get up and start baking cookies.",
-    "prompt_display": "一个人正在写电子邮件，突然这个人起身开始烤饼干",
-    "sample_index": 2,
+    "prompt_input": "A water droplet slides down the edge of a smooth sheet of aluminum, maintaining its spherical form",
+    "prompt_eval_en": "A water droplet slides down the edge of a smooth sheet of aluminum, maintaining its spherical form",
+    "prompt_display": "一滴水沿着光滑的铝片边缘滑下，保持球形下落",
+    "sample_index": 0,
     "seed": 2100039,
     "duration": 10,
     "fps": 25,
@@ -626,11 +626,11 @@
   {
     "case_id": "t2v-0040",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Mechanics"
     ],
-    "prompt_input": "一只狗正在公园里奔跑，突然它开始翻越木桩",
-    "prompt_eval_en": "A dog is running through the park, then it suddenly starts jumping over logs.",
-    "prompt_display": "一只狗正在公园里奔跑，突然它开始翻越木桩",
+    "prompt_input": "A bottle of water is opened in the space station, and the water starts to float out in irregular shapes.",
+    "prompt_eval_en": "A bottle of water is opened in the space station, and the water starts to float out in irregular shapes.",
+    "prompt_display": "在空间站中，打开一瓶水，水开始以不规则的形状漂浮出来",
     "sample_index": 0,
     "seed": 2100040,
     "duration": 10,
@@ -642,12 +642,12 @@
   {
     "case_id": "t2v-0041",
     "dimension": [
-      "Motion_Order_Understanding"
+      "Mechanics"
     ],
-    "prompt_input": "一只狗正在公园里奔跑，突然它开始翻越木桩",
-    "prompt_eval_en": "A dog is running through the park, then it suddenly starts jumping over logs.",
-    "prompt_display": "一只狗正在公园里奔跑，突然它开始翻越木桩",
-    "sample_index": 1,
+    "prompt_input": "A container of whipped cream is opened in the space station, and the foam slowly expands in all directions.",
+    "prompt_eval_en": "A container of whipped cream is opened in the space station, and the foam slowly expands in all directions.",
+    "prompt_display": "在空间站中，打开一罐搅打奶油，奶油泡沫缓慢地向四周扩散",
+    "sample_index": 0,
     "seed": 2100041,
     "duration": 10,
     "fps": 25,
@@ -660,10 +660,10 @@
     "dimension": [
       "Motion_Order_Understanding"
     ],
-    "prompt_input": "一只狗正在公园里奔跑，突然它开始翻越木桩",
-    "prompt_eval_en": "A dog is running through the park, then it suddenly starts jumping over logs.",
-    "prompt_display": "一只狗正在公园里奔跑，突然它开始翻越木桩",
-    "sample_index": 2,
+    "prompt_input": "A person is sitting on the couch, then suddenly they get up and start sweeping the floor.",
+    "prompt_eval_en": "A person is sitting on the couch, then suddenly they get up and start sweeping the floor.",
+    "prompt_display": "一个人正坐在沙发上，突然这个人站起来开始扫地",
+    "sample_index": 0,
     "seed": 2100042,
     "duration": 10,
     "fps": 25,
@@ -676,9 +676,9 @@
     "dimension": [
       "Motion_Order_Understanding"
     ],
-    "prompt_input": "一只猫正坐在窗台上，突然它跳了下来，开始探索房间",
-    "prompt_eval_en": "A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.",
-    "prompt_display": "一只猫正坐在窗台上，突然它跳了下来，开始探索房间",
+    "prompt_input": "A bird is perched on a branch, then it suddenly flies down to the ground.",
+    "prompt_eval_en": "A bird is perched on a branch, then it suddenly flies down to the ground.",
+    "prompt_display": "一只鸟在树枝上栖息，突然它飞到了地面上",
     "sample_index": 0,
     "seed": 2100043,
     "duration": 10,
@@ -692,10 +692,10 @@
     "dimension": [
       "Motion_Order_Understanding"
     ],
-    "prompt_input": "一只猫正坐在窗台上，突然它跳了下来，开始探索房间",
-    "prompt_eval_en": "A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.",
-    "prompt_display": "一只猫正坐在窗台上，突然它跳了下来，开始探索房间",
-    "sample_index": 1,
+    "prompt_input": "A person is writing an email, then they suddenly get up and start baking cookies.",
+    "prompt_eval_en": "A person is writing an email, then they suddenly get up and start baking cookies.",
+    "prompt_display": "一个人正在写电子邮件，突然这个人起身开始烤饼干",
+    "sample_index": 0,
     "seed": 2100044,
     "duration": 10,
     "fps": 25,
@@ -708,10 +708,10 @@
     "dimension": [
       "Motion_Order_Understanding"
     ],
-    "prompt_input": "一只猫正坐在窗台上，突然它跳了下来，开始探索房间",
-    "prompt_eval_en": "A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.",
-    "prompt_display": "一只猫正坐在窗台上，突然它跳了下来，开始探索房间",
-    "sample_index": 2,
+    "prompt_input": "A dog is running through the park, then it suddenly starts jumping over logs.",
+    "prompt_eval_en": "A dog is running through the park, then it suddenly starts jumping over logs.",
+    "prompt_display": "一只狗正在公园里奔跑，突然它开始翻越木桩",
+    "sample_index": 0,
     "seed": 2100045,
     "duration": 10,
     "fps": 25,
@@ -722,11 +722,11 @@
   {
     "case_id": "t2v-0046",
     "dimension": [
-      "Motion_Rationality"
+      "Motion_Order_Understanding"
     ],
-    "prompt_input": "一个人正在从热气腾腾的碗里吸溜面条",
-    "prompt_eval_en": "A person is slurping noodles from a steaming bowl.",
-    "prompt_display": "一个人正在从热气腾腾的碗里吸溜面条",
+    "prompt_input": "A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.",
+    "prompt_eval_en": "A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.",
+    "prompt_display": "一只猫正坐在窗台上，突然它跳了下来，开始探索房间",
     "sample_index": 0,
     "seed": 2100046,
     "duration": 10,
@@ -738,12 +738,12 @@
   {
     "case_id": "t2v-0047",
     "dimension": [
-      "Motion_Rationality"
+      "Motion_Order_Understanding"
     ],
-    "prompt_input": "一个人正在从热气腾腾的碗里吸溜面条",
-    "prompt_eval_en": "A person is slurping noodles from a steaming bowl.",
-    "prompt_display": "一个人正在从热气腾腾的碗里吸溜面条",
-    "sample_index": 1,
+    "prompt_input": "A horse is trotting in the field, then it suddenly starts drinking from a stream.",
+    "prompt_eval_en": "A horse is trotting in the field, then it suddenly starts drinking from a stream.",
+    "prompt_display": "一匹马在田野里小跑，突然它开始在小溪边喝水",
+    "sample_index": 0,
     "seed": 2100047,
     "duration": 10,
     "fps": 25,
@@ -754,12 +754,12 @@
   {
     "case_id": "t2v-0048",
     "dimension": [
-      "Motion_Rationality"
+      "Motion_Order_Understanding"
     ],
-    "prompt_input": "一个人正在从热气腾腾的碗里吸溜面条",
-    "prompt_eval_en": "A person is slurping noodles from a steaming bowl.",
-    "prompt_display": "一个人正在从热气腾腾的碗里吸溜面条",
-    "sample_index": 2,
+    "prompt_input": "A person is drinking a glass of water, then they suddenly start cleaning the windows.",
+    "prompt_eval_en": "A person is drinking a glass of water, then they suddenly start cleaning the windows.",
+    "prompt_display": "一个人正在喝水，突然这个人开始擦窗户",
+    "sample_index": 0,
     "seed": 2100048,
     "duration": 10,
     "fps": 25,
@@ -772,9 +772,9 @@
     "dimension": [
       "Motion_Rationality"
     ],
-    "prompt_input": "一个人正在往煎锅里倒橄榄油",
-    "prompt_eval_en": "A person is pouring olive oil into a frying pan.",
-    "prompt_display": "一个人正在往煎锅里倒橄榄油",
+    "prompt_input": "A person is slurping noodles from a steaming bowl.",
+    "prompt_eval_en": "A person is slurping noodles from a steaming bowl.",
+    "prompt_display": "一个人正在从热气腾腾的碗里吸溜面条",
     "sample_index": 0,
     "seed": 2100049,
     "duration": 10,
@@ -788,10 +788,10 @@
     "dimension": [
       "Motion_Rationality"
     ],
-    "prompt_input": "一个人正在往煎锅里倒橄榄油",
+    "prompt_input": "A person is pouring olive oil into a frying pan.",
     "prompt_eval_en": "A person is pouring olive oil into a frying pan.",
     "prompt_display": "一个人正在往煎锅里倒橄榄油",
-    "sample_index": 1,
+    "sample_index": 0,
     "seed": 2100050,
     "duration": 10,
     "fps": 25,
@@ -804,10 +804,10 @@
     "dimension": [
       "Motion_Rationality"
     ],
-    "prompt_input": "一个人正在往煎锅里倒橄榄油",
-    "prompt_eval_en": "A person is pouring olive oil into a frying pan.",
-    "prompt_display": "一个人正在往煎锅里倒橄榄油",
-    "sample_index": 2,
+    "prompt_input": "A person is walking up the stairs.",
+    "prompt_eval_en": "A person is walking up the stairs.",
+    "prompt_display": "一个人正在上楼梯",
+    "sample_index": 0,
     "seed": 2100051,
     "duration": 10,
     "fps": 25,
@@ -820,9 +820,9 @@
     "dimension": [
       "Motion_Rationality"
     ],
-    "prompt_input": "一个人正在上楼梯",
-    "prompt_eval_en": "A person is walking up the stairs.",
-    "prompt_display": "一个人正在上楼梯",
+    "prompt_input": "A person is opening the window.",
+    "prompt_eval_en": "A person is opening the window.",
+    "prompt_display": "一个人正在打开窗户",
     "sample_index": 0,
     "seed": 2100052,
     "duration": 10,
@@ -836,10 +836,10 @@
     "dimension": [
       "Motion_Rationality"
     ],
-    "prompt_input": "一个人正在上楼梯",
-    "prompt_eval_en": "A person is walking up the stairs.",
-    "prompt_display": "一个人正在上楼梯",
-    "sample_index": 1,
+    "prompt_input": "A person is moving the chair.",
+    "prompt_eval_en": "A person is moving the chair.",
+    "prompt_display": "一个人在移动椅子",
+    "sample_index": 0,
     "seed": 2100053,
     "duration": 10,
     "fps": 25,
@@ -850,12 +850,12 @@
   {
     "case_id": "t2v-0054",
     "dimension": [
-      "Motion_Rationality"
+      "Multi-View_Consistency"
     ],
-    "prompt_input": "一个人正在上楼梯",
-    "prompt_eval_en": "A person is walking up the stairs.",
-    "prompt_display": "一个人正在上楼梯",
-    "sample_index": 2,
+    "prompt_input": "The camera orbits around. Castle, the camera circles around.",
+    "prompt_eval_en": "The camera orbits around. Castle, the camera circles around.",
+    "prompt_display": "城堡，相机环绕镜头",
+    "sample_index": 0,
     "seed": 2100054,
     "duration": 10,
     "fps": 25,
@@ -866,11 +866,11 @@
   {
     "case_id": "t2v-0055",
     "dimension": [
-      "Motion_Rationality"
+      "Multi-View_Consistency"
     ],
-    "prompt_input": "一个人正在打开窗户",
-    "prompt_eval_en": "A person is opening the window.",
-    "prompt_display": "一个人正在打开窗户",
+    "prompt_input": "The camera orbits around. Machu Picchu, the camera circles around.",
+    "prompt_eval_en": "The camera orbits around. Machu Picchu, the camera circles around.",
+    "prompt_display": "马丘比丘，相机环绕镜头",
     "sample_index": 0,
     "seed": 2100055,
     "duration": 10,
@@ -882,12 +882,12 @@
   {
     "case_id": "t2v-0056",
     "dimension": [
-      "Motion_Rationality"
+      "Multi-View_Consistency"
     ],
-    "prompt_input": "一个人正在打开窗户",
-    "prompt_eval_en": "A person is opening the window.",
-    "prompt_display": "一个人正在打开窗户",
-    "sample_index": 1,
+    "prompt_input": "The camera orbits around. Chess Piece Queen, the camera circles around.",
+    "prompt_eval_en": "The camera orbits around. Chess Piece Queen, the camera circles around.",
+    "prompt_display": "国际象棋中的皇后，相机环绕镜头",
+    "sample_index": 0,
     "seed": 2100056,
     "duration": 10,
     "fps": 25,
@@ -898,12 +898,12 @@
   {
     "case_id": "t2v-0057",
     "dimension": [
-      "Motion_Rationality"
+      "Multi-View_Consistency"
     ],
-    "prompt_input": "一个人正在打开窗户",
-    "prompt_eval_en": "A person is opening the window.",
-    "prompt_display": "一个人正在打开窗户",
-    "sample_index": 2,
+    "prompt_input": "The camera orbits around. Train, the camera circles around.",
+    "prompt_eval_en": "The camera orbits around. Train, the camera circles around.",
+    "prompt_display": "火车，相机环绕镜头",
+    "sample_index": 0,
     "seed": 2100057,
     "duration": 10,
     "fps": 25,
@@ -914,11 +914,11 @@
   {
     "case_id": "t2v-0058",
     "dimension": [
-      "Motion_Rationality"
+      "Multi-View_Consistency"
     ],
-    "prompt_input": "一个人在移动椅子",
-    "prompt_eval_en": "A person is moving the chair.",
-    "prompt_display": "一个人在移动椅子",
+    "prompt_input": "The camera orbits around. Trex, the camera circles around.",
+    "prompt_eval_en": "The camera orbits around. Trex, the camera circles around.",
+    "prompt_display": "霸王龙，相机环绕镜头",
     "sample_index": 0,
     "seed": 2100058,
     "duration": 10,
@@ -930,12 +930,12 @@
   {
     "case_id": "t2v-0059",
     "dimension": [
-      "Motion_Rationality"
+      "Complex_Plot"
     ],
-    "prompt_input": "一个人在移动椅子",
-    "prompt_eval_en": "A person is moving the chair.",
-    "prompt_display": "一个人在移动椅子",
-    "sample_index": 1,
+    "prompt_input": "The match began, and Team A quickly organized an attack, breaking through Team B's defense with fast passes. The forward accurately kicked the ball into the goal, taking a 1-0 lead. Team B did not panic; they used a long pass to quickly counterattack. The forward calmly shot past the goalkeeper, and the ball went straight into the net, making it 1-1. At this point, the game entered a stalemate. Both teams' defenses were solid, and the match became a fierce battle. In the second half, Team A had a corner kick. The high ball delivered by the player was headed in by the center-back who jumped high, putting Team A in the lead at 2-1. In the final moments of the game, Team B got a penalty kick. The forward took the shot without hesitation, sending the ball into the net to make it 2-2. Finally, in the last moments of extra time, Team A used a quick counterattack and a long-range shot from outside the box flew straight into the corner, securing the win with a 3-2 score.",
+    "prompt_eval_en": "The match began, and Team A quickly organized an attack, breaking through Team B's defense with fast passes. The forward accurately kicked the ball into the goal, taking a 1-0 lead. Team B did not panic; they used a long pass to quickly counterattack. The forward calmly shot past the goalkeeper, and the ball went straight into the net, making it 1-1. At this point, the game entered a stalemate. Both teams' defenses were solid, and the match became a fierce battle. In the second half, Team A had a corner kick. The high ball delivered by the player was headed in by the center-back who jumped high, putting Team A in the lead at 2-1. In the final moments of the game, Team B got a penalty kick. The forward took the shot without hesitation, sending the ball into the net to make it 2-2. Finally, in the last moments of extra time, Team A used a quick counterattack and a long-range shot from outside the box flew straight into the corner, securing the win with a 3-2 score.",
+    "prompt_display": "足球比赛开始，A队迅速组织进攻，通过快速传球突破了B队的防线。前锋精准地将球踢入球门，以1-0领先。B队并没有慌乱，他们利用长传快速反击。前锋冷静地射门，足球顺利入网，将比分扳为1-1。此时，比赛进入僵持阶段。双方的防守都很稳固，比赛变成了一场激烈的较量。下半场，A队获得一个角球。球员传出的高球被中后卫高高跃起头球攻入，使A队以2-1领先。在比赛的最后时刻，B队获得一个点球。前锋毫不犹豫地射门，将球送入网中，将比分扳为2-2。最终，在加时赛的最后时刻，A队利用快速反击，一记禁区外的远射直飞球门角落，以3-2锁定胜局",
+    "sample_index": 0,
     "seed": 2100059,
     "duration": 10,
     "fps": 25,
@@ -946,12 +946,12 @@
   {
     "case_id": "t2v-0060",
     "dimension": [
-      "Motion_Rationality"
+      "Complex_Plot"
     ],
-    "prompt_input": "一个人在移动椅子",
-    "prompt_eval_en": "A person is moving the chair.",
-    "prompt_display": "一个人在移动椅子",
-    "sample_index": 2,
+    "prompt_input": "A brave young girl set off on an adventure to find five ancient artifacts. First, she crossed the desolate desert, finding the endless water bottle with the help of a giant desert turtle. Next, she went to the ancient library, solved the guardian spirit’s riddle, and obtained the book of eternity. She entered the mysterious forest, fought against a giant beast, and earned the heart of the forest. She then climbed the dangerous lightning mountains, passed the god of lightning's trials, and obtained the lightning staff. Lastly, she ventured into the deep underground caves, defeated the underworld guards, and obtained the stone of life. The girl combined all five artifacts, defeated the dark sorcerer, and saved the world.",
+    "prompt_eval_en": "A brave young girl set off on an adventure to find five ancient artifacts. First, she crossed the desolate desert, finding the endless water bottle with the help of a giant desert turtle. Next, she went to the ancient library, solved the guardian spirit’s riddle, and obtained the book of eternity. She entered the mysterious forest, fought against a giant beast, and earned the heart of the forest. She then climbed the dangerous lightning mountains, passed the god of lightning's trials, and obtained the lightning staff. Lastly, she ventured into the deep underground caves, defeated the underworld guards, and obtained the stone of life. The girl combined all five artifacts, defeated the dark sorcerer, and saved the world.",
+    "prompt_display": "一个勇敢的年轻女孩踏上了一次冒险之旅，寻找五件古代神器。首先，她穿越了荒凉的沙漠，在一只巨大的沙漠龟的帮助下找到了无尽水瓶。接着，她来到古老的图书馆，解开了守护灵的谜题，获得了永恒之书。她进入神秘的森林，与巨兽搏斗，赢得了森林之心。然后，她攀登危险的雷电山，通过了雷神的试炼，得到了雷电法杖。最后，她深入地下洞穴，击败了冥界守卫，获得了生命之石。女孩将五件神器结合起来，打败了黑暗巫师，拯救了世界",
+    "sample_index": 0,
     "seed": 2100060,
     "duration": 10,
     "fps": 25,
@@ -962,11 +962,11 @@
   {
     "case_id": "t2v-0061",
     "dimension": [
-      "Multi-View_Consistency"
+      "Complex_Plot"
     ],
-    "prompt_input": "城堡，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Castle, the camera circles around.",
-    "prompt_display": "城堡，相机环绕镜头",
+    "prompt_input": "A little girl received a mysterious gift—the ancient time key. She used the key to open a sealed door and entered the time house. On the first day, she found a room filled with books, each with a different story. On the second day, she was taken to an ancient kitchen filled with strange smells, where a kind witch taught her how to make magic cookies that could change the past. On the third day, she found a mirror where her reflection looked completely different, even unrecognizable. On the fourth day, she planted a seed in the secret garden of the time house, and miraculously, it grew into a huge tree overnight. Finally, she discovered that she had always been living in a world unaffected by time, and the time house was her true home.",
+    "prompt_eval_en": "A little girl received a mysterious gift—the ancient time key. She used the key to open a sealed door and entered the time house. On the first day, she found a room filled with books, each with a different story. On the second day, she was taken to an ancient kitchen filled with strange smells, where a kind witch taught her how to make magic cookies that could change the past. On the third day, she found a mirror where her reflection looked completely different, even unrecognizable. On the fourth day, she planted a seed in the secret garden of the time house, and miraculously, it grew into a huge tree overnight. Finally, she discovered that she had always been living in a world unaffected by time, and the time house was her true home.",
+    "prompt_display": "一个小女孩收到了一份神秘的礼物——古老的时间钥匙。她用这把钥匙打开了一扇封闭的门，进入了时间屋。第一天，她发现了一个房间，里面满是书，每本书都有不同的故事。第二天，她被带到一个充满奇异气味的古老厨房，一位善良的女巫教她制作可以改变过去的魔法饼干。第三天，她发现了一面镜子，镜中的自己看起来完全不同，甚至无法辨认。第四天，她在时间屋的秘密花园里种下了一颗种子，奇迹般地，它在一夜之间长成了一棵大树。最后，她发现自己一直生活在一个不受时间影响的世界里，而时间屋才是她真正的家",
     "sample_index": 0,
     "seed": 2100061,
     "duration": 10,
@@ -978,12 +978,12 @@
   {
     "case_id": "t2v-0062",
     "dimension": [
-      "Multi-View_Consistency"
+      "Complex_Plot"
     ],
-    "prompt_input": "城堡，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Castle, the camera circles around.",
-    "prompt_display": "城堡，相机环绕镜头",
-    "sample_index": 1,
+    "prompt_input": "There was an ancient maze that was said to grant endless wealth to whoever could successfully escape it. To uncover the mystery of his missing father, a young adventurer named Allen decided to enter the maze. On the first level, he met a mysterious cat that told him the maze had five levels, each testing one’s wisdom and courage. Allen successfully passed the first two levels, but on the third level, he encountered an illusion of himself and lost his way. After an awakening moment, he overcame the illusion and successfully passed the remaining two levels. In the end, Allen discovered that the maze’s exit didn’t lead to wealth but to the key to his family’s hidden secrets.",
+    "prompt_eval_en": "There was an ancient maze that was said to grant endless wealth to whoever could successfully escape it. To uncover the mystery of his missing father, a young adventurer named Allen decided to enter the maze. On the first level, he met a mysterious cat that told him the maze had five levels, each testing one’s wisdom and courage. Allen successfully passed the first two levels, but on the third level, he encountered an illusion of himself and lost his way. After an awakening moment, he overcame the illusion and successfully passed the remaining two levels. In the end, Allen discovered that the maze’s exit didn’t lead to wealth but to the key to his family’s hidden secrets.",
+    "prompt_display": "有一个古老的迷宫，据说任何能够成功逃脱的人都能获得无尽的财富。为了揭开失踪父亲的谜团，一位名叫艾伦的年轻冒险家决定进入迷宫。在第一层，他遇到了一只神秘的猫，猫告诉他迷宫有五层，每一层都考验一个人的智慧和勇气。艾伦成功通过了前两层，但在第三层，他遇到了自己的幻影并迷失了方向。在一次觉醒后，他克服了幻影，成功通过了剩下的两层。最终，艾伦发现迷宫的出口并没有通向财富，而是通向了他家族隐藏秘密的钥匙",
+    "sample_index": 0,
     "seed": 2100062,
     "duration": 10,
     "fps": 25,
@@ -994,445 +994,13 @@
   {
     "case_id": "t2v-0063",
     "dimension": [
-      "Multi-View_Consistency"
+      "Complex_Plot"
     ],
-    "prompt_input": "城堡，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Castle, the camera circles around.",
-    "prompt_display": "城堡，相机环绕镜头",
-    "sample_index": 2,
+    "prompt_input": "In a forgotten, ancient village, all the clocks had stopped, and time seemed to stand still. The villagers were trapped in a perpetual state of idleness. A young clockmaker named Daniel decided to find the cause and repair the clock tower. He discovered that the heart of the tower’s clock had been stolen by a giant mechanical bird, which hid in an underground palace. Daniel ventured deep into the palace, fighting monsters and avoiding traps, and eventually found the bird and repaired it. By fixing the bird’s mechanism, he restored the flow of time in the village. However, Daniel realized that every time he restored time, a certain memory of the village would be lost. In the end, Daniel chose to sacrifice his own memories to restart time, giving the villagers a new beginning.",
+    "prompt_eval_en": "In a forgotten, ancient village, all the clocks had stopped, and time seemed to stand still. The villagers were trapped in a perpetual state of idleness. A young clockmaker named Daniel decided to find the cause and repair the clock tower. He discovered that the heart of the tower’s clock had been stolen by a giant mechanical bird, which hid in an underground palace. Daniel ventured deep into the palace, fighting monsters and avoiding traps, and eventually found the bird and repaired it. By fixing the bird’s mechanism, he restored the flow of time in the village. However, Daniel realized that every time he restored time, a certain memory of the village would be lost. In the end, Daniel chose to sacrifice his own memories to restart time, giving the villagers a new beginning.",
+    "prompt_display": "在一个被遗忘的古老村庄里，所有的钟都停了，时间仿佛静止不动。村民们被困在永恒的闲散状态中。一位年轻的钟表匠名叫丹尼尔，决定找出原因并修复钟楼。他发现钟楼的核心部件被一只巨大的机械鸟偷走了，而这只鸟藏在地下宫殿中。丹尼尔深入宫殿，打怪兽、避陷阱，最终找到了那只鸟并修复了它。通过修复鸟的机制，他恢复了村庄的时间流动。然而，丹尼尔意识到，每次他恢复时间，村庄的一段记忆就会消失。最终，丹尼尔选择牺牲自己的记忆来重启时间，为村民们带来一个新的开始",
+    "sample_index": 0,
     "seed": 2100063,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0064",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "马丘比丘，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Machu Picchu, the camera circles around.",
-    "prompt_display": "马丘比丘，相机环绕镜头",
-    "sample_index": 0,
-    "seed": 2100064,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0065",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "马丘比丘，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Machu Picchu, the camera circles around.",
-    "prompt_display": "马丘比丘，相机环绕镜头",
-    "sample_index": 1,
-    "seed": 2100065,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0066",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "马丘比丘，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Machu Picchu, the camera circles around.",
-    "prompt_display": "马丘比丘，相机环绕镜头",
-    "sample_index": 2,
-    "seed": 2100066,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0067",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "国际象棋中的皇后，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Chess Piece Queen, the camera circles around.",
-    "prompt_display": "国际象棋中的皇后，相机环绕镜头",
-    "sample_index": 0,
-    "seed": 2100067,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0068",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "国际象棋中的皇后，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Chess Piece Queen, the camera circles around.",
-    "prompt_display": "国际象棋中的皇后，相机环绕镜头",
-    "sample_index": 1,
-    "seed": 2100068,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0069",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "国际象棋中的皇后，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Chess Piece Queen, the camera circles around.",
-    "prompt_display": "国际象棋中的皇后，相机环绕镜头",
-    "sample_index": 2,
-    "seed": 2100069,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0070",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "火车，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Train, the camera circles around.",
-    "prompt_display": "火车，相机环绕镜头",
-    "sample_index": 0,
-    "seed": 2100070,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0071",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "火车，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Train, the camera circles around.",
-    "prompt_display": "火车，相机环绕镜头",
-    "sample_index": 1,
-    "seed": 2100071,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0072",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "火车，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Train, the camera circles around.",
-    "prompt_display": "火车，相机环绕镜头",
-    "sample_index": 2,
-    "seed": 2100072,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0073",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "霸王龙，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Trex, the camera circles around.",
-    "prompt_display": "霸王龙，相机环绕镜头",
-    "sample_index": 0,
-    "seed": 2100073,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0074",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "霸王龙，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Trex, the camera circles around.",
-    "prompt_display": "霸王龙，相机环绕镜头",
-    "sample_index": 1,
-    "seed": 2100074,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0075",
-    "dimension": [
-      "Multi-View_Consistency"
-    ],
-    "prompt_input": "霸王龙，相机环绕镜头",
-    "prompt_eval_en": "The camera orbits around. Trex, the camera circles around.",
-    "prompt_display": "霸王龙，相机环绕镜头",
-    "sample_index": 2,
-    "seed": 2100075,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0076",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "足球比赛开始，A队迅速组织进攻，通过快速传球突破了B队的防线。前锋精准地将球踢入球门，以1-0领先。B队并没有慌乱，他们利用长传快速反击。前锋冷静地射门，足球顺利入网，将比分扳为1-1。此时，比赛进入僵持阶段。双方的防守都很稳固，比赛变成了一场激烈的较量。下半场，A队获得一个角球。球员传出的高球被中后卫高高跃起头球攻入，使A队以2-1领先。在比赛的最后时刻，B队获得一个点球。前锋毫不犹豫地射门，将球送入网中，将比分扳为2-2。最终，在加时赛的最后时刻，A队利用快速反击，一记禁区外的远射直飞球门角落，以3-2锁定胜局",
-    "prompt_eval_en": "The match began, and Team A quickly organized an attack, breaking through Team B's defense with fast passes. The forward accurately kicked the ball into the goal, taking a 1-0 lead. Team B did not panic; they used a long pass to quickly counterattack. The forward calmly shot past the goalkeeper, and the ball went straight into the net, making it 1-1. At this point, the game entered a stalemate. Both teams' defenses were solid, and the match became a fierce battle. In the second half, Team A had a corner kick. The high ball delivered by the player was headed in by the center-back who jumped high, putting Team A in the lead at 2-1. In the final moments of the game, Team B got a penalty kick. The forward took the shot without hesitation, sending the ball into the net to make it 2-2. Finally, in the last moments of extra time, Team A used a quick counterattack and a long-range shot from outside the box flew straight into the corner, securing the win with a 3-2 score.",
-    "prompt_display": "足球比赛开始，A队迅速组织进攻，通过快速传球突破了B队的防线。前锋精准地将球踢入球门，以1-0领先。B队并没有慌乱，他们利用长传快速反击。前锋冷静地射门，足球顺利入网，将比分扳为1-1。此时，比赛进入僵持阶段。双方的防守都很稳固，比赛变成了一场激烈的较量。下半场，A队获得一个角球。球员传出的高球被中后卫高高跃起头球攻入，使A队以2-1领先。在比赛的最后时刻，B队获得一个点球。前锋毫不犹豫地射门，将球送入网中，将比分扳为2-2。最终，在加时赛的最后时刻，A队利用快速反击，一记禁区外的远射直飞球门角落，以3-2锁定胜局",
-    "sample_index": 0,
-    "seed": 2100076,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0077",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "足球比赛开始，A队迅速组织进攻，通过快速传球突破了B队的防线。前锋精准地将球踢入球门，以1-0领先。B队并没有慌乱，他们利用长传快速反击。前锋冷静地射门，足球顺利入网，将比分扳为1-1。此时，比赛进入僵持阶段。双方的防守都很稳固，比赛变成了一场激烈的较量。下半场，A队获得一个角球。球员传出的高球被中后卫高高跃起头球攻入，使A队以2-1领先。在比赛的最后时刻，B队获得一个点球。前锋毫不犹豫地射门，将球送入网中，将比分扳为2-2。最终，在加时赛的最后时刻，A队利用快速反击，一记禁区外的远射直飞球门角落，以3-2锁定胜局",
-    "prompt_eval_en": "The match began, and Team A quickly organized an attack, breaking through Team B's defense with fast passes. The forward accurately kicked the ball into the goal, taking a 1-0 lead. Team B did not panic; they used a long pass to quickly counterattack. The forward calmly shot past the goalkeeper, and the ball went straight into the net, making it 1-1. At this point, the game entered a stalemate. Both teams' defenses were solid, and the match became a fierce battle. In the second half, Team A had a corner kick. The high ball delivered by the player was headed in by the center-back who jumped high, putting Team A in the lead at 2-1. In the final moments of the game, Team B got a penalty kick. The forward took the shot without hesitation, sending the ball into the net to make it 2-2. Finally, in the last moments of extra time, Team A used a quick counterattack and a long-range shot from outside the box flew straight into the corner, securing the win with a 3-2 score.",
-    "prompt_display": "足球比赛开始，A队迅速组织进攻，通过快速传球突破了B队的防线。前锋精准地将球踢入球门，以1-0领先。B队并没有慌乱，他们利用长传快速反击。前锋冷静地射门，足球顺利入网，将比分扳为1-1。此时，比赛进入僵持阶段。双方的防守都很稳固，比赛变成了一场激烈的较量。下半场，A队获得一个角球。球员传出的高球被中后卫高高跃起头球攻入，使A队以2-1领先。在比赛的最后时刻，B队获得一个点球。前锋毫不犹豫地射门，将球送入网中，将比分扳为2-2。最终，在加时赛的最后时刻，A队利用快速反击，一记禁区外的远射直飞球门角落，以3-2锁定胜局",
-    "sample_index": 1,
-    "seed": 2100077,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0078",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "足球比赛开始，A队迅速组织进攻，通过快速传球突破了B队的防线。前锋精准地将球踢入球门，以1-0领先。B队并没有慌乱，他们利用长传快速反击。前锋冷静地射门，足球顺利入网，将比分扳为1-1。此时，比赛进入僵持阶段。双方的防守都很稳固，比赛变成了一场激烈的较量。下半场，A队获得一个角球。球员传出的高球被中后卫高高跃起头球攻入，使A队以2-1领先。在比赛的最后时刻，B队获得一个点球。前锋毫不犹豫地射门，将球送入网中，将比分扳为2-2。最终，在加时赛的最后时刻，A队利用快速反击，一记禁区外的远射直飞球门角落，以3-2锁定胜局",
-    "prompt_eval_en": "The match began, and Team A quickly organized an attack, breaking through Team B's defense with fast passes. The forward accurately kicked the ball into the goal, taking a 1-0 lead. Team B did not panic; they used a long pass to quickly counterattack. The forward calmly shot past the goalkeeper, and the ball went straight into the net, making it 1-1. At this point, the game entered a stalemate. Both teams' defenses were solid, and the match became a fierce battle. In the second half, Team A had a corner kick. The high ball delivered by the player was headed in by the center-back who jumped high, putting Team A in the lead at 2-1. In the final moments of the game, Team B got a penalty kick. The forward took the shot without hesitation, sending the ball into the net to make it 2-2. Finally, in the last moments of extra time, Team A used a quick counterattack and a long-range shot from outside the box flew straight into the corner, securing the win with a 3-2 score.",
-    "prompt_display": "足球比赛开始，A队迅速组织进攻，通过快速传球突破了B队的防线。前锋精准地将球踢入球门，以1-0领先。B队并没有慌乱，他们利用长传快速反击。前锋冷静地射门，足球顺利入网，将比分扳为1-1。此时，比赛进入僵持阶段。双方的防守都很稳固，比赛变成了一场激烈的较量。下半场，A队获得一个角球。球员传出的高球被中后卫高高跃起头球攻入，使A队以2-1领先。在比赛的最后时刻，B队获得一个点球。前锋毫不犹豫地射门，将球送入网中，将比分扳为2-2。最终，在加时赛的最后时刻，A队利用快速反击，一记禁区外的远射直飞球门角落，以3-2锁定胜局",
-    "sample_index": 2,
-    "seed": 2100078,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0079",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "一个勇敢的年轻女孩踏上了一次冒险之旅，寻找五件古代神器。首先，她穿越了荒凉的沙漠，在一只巨大的沙漠龟的帮助下找到了无尽水瓶。接着，她来到古老的图书馆，解开了守护灵的谜题，获得了永恒之书。她进入神秘的森林，与巨兽搏斗，赢得了森林之心。然后，她攀登危险的雷电山，通过了雷神的试炼，得到了雷电法杖。最后，她深入地下洞穴，击败了冥界守卫，获得了生命之石。女孩将五件神器结合起来，打败了黑暗巫师，拯救了世界",
-    "prompt_eval_en": "A brave young girl set off on an adventure to find five ancient artifacts. First, she crossed the desolate desert, finding the endless water bottle with the help of a giant desert turtle. Next, she went to the ancient library, solved the guardian spirit’s riddle, and obtained the book of eternity. She entered the mysterious forest, fought against a giant beast, and earned the heart of the forest. She then climbed the dangerous lightning mountains, passed the god of lightning's trials, and obtained the lightning staff. Lastly, she ventured into the deep underground caves, defeated the underworld guards, and obtained the stone of life. The girl combined all five artifacts, defeated the dark sorcerer, and saved the world.",
-    "prompt_display": "一个勇敢的年轻女孩踏上了一次冒险之旅，寻找五件古代神器。首先，她穿越了荒凉的沙漠，在一只巨大的沙漠龟的帮助下找到了无尽水瓶。接着，她来到古老的图书馆，解开了守护灵的谜题，获得了永恒之书。她进入神秘的森林，与巨兽搏斗，赢得了森林之心。然后，她攀登危险的雷电山，通过了雷神的试炼，得到了雷电法杖。最后，她深入地下洞穴，击败了冥界守卫，获得了生命之石。女孩将五件神器结合起来，打败了黑暗巫师，拯救了世界",
-    "sample_index": 0,
-    "seed": 2100079,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0080",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "一个勇敢的年轻女孩踏上了一次冒险之旅，寻找五件古代神器。首先，她穿越了荒凉的沙漠，在一只巨大的沙漠龟的帮助下找到了无尽水瓶。接着，她来到古老的图书馆，解开了守护灵的谜题，获得了永恒之书。她进入神秘的森林，与巨兽搏斗，赢得了森林之心。然后，她攀登危险的雷电山，通过了雷神的试炼，得到了雷电法杖。最后，她深入地下洞穴，击败了冥界守卫，获得了生命之石。女孩将五件神器结合起来，打败了黑暗巫师，拯救了世界",
-    "prompt_eval_en": "A brave young girl set off on an adventure to find five ancient artifacts. First, she crossed the desolate desert, finding the endless water bottle with the help of a giant desert turtle. Next, she went to the ancient library, solved the guardian spirit’s riddle, and obtained the book of eternity. She entered the mysterious forest, fought against a giant beast, and earned the heart of the forest. She then climbed the dangerous lightning mountains, passed the god of lightning's trials, and obtained the lightning staff. Lastly, she ventured into the deep underground caves, defeated the underworld guards, and obtained the stone of life. The girl combined all five artifacts, defeated the dark sorcerer, and saved the world.",
-    "prompt_display": "一个勇敢的年轻女孩踏上了一次冒险之旅，寻找五件古代神器。首先，她穿越了荒凉的沙漠，在一只巨大的沙漠龟的帮助下找到了无尽水瓶。接着，她来到古老的图书馆，解开了守护灵的谜题，获得了永恒之书。她进入神秘的森林，与巨兽搏斗，赢得了森林之心。然后，她攀登危险的雷电山，通过了雷神的试炼，得到了雷电法杖。最后，她深入地下洞穴，击败了冥界守卫，获得了生命之石。女孩将五件神器结合起来，打败了黑暗巫师，拯救了世界",
-    "sample_index": 1,
-    "seed": 2100080,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0081",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "一个勇敢的年轻女孩踏上了一次冒险之旅，寻找五件古代神器。首先，她穿越了荒凉的沙漠，在一只巨大的沙漠龟的帮助下找到了无尽水瓶。接着，她来到古老的图书馆，解开了守护灵的谜题，获得了永恒之书。她进入神秘的森林，与巨兽搏斗，赢得了森林之心。然后，她攀登危险的雷电山，通过了雷神的试炼，得到了雷电法杖。最后，她深入地下洞穴，击败了冥界守卫，获得了生命之石。女孩将五件神器结合起来，打败了黑暗巫师，拯救了世界",
-    "prompt_eval_en": "A brave young girl set off on an adventure to find five ancient artifacts. First, she crossed the desolate desert, finding the endless water bottle with the help of a giant desert turtle. Next, she went to the ancient library, solved the guardian spirit’s riddle, and obtained the book of eternity. She entered the mysterious forest, fought against a giant beast, and earned the heart of the forest. She then climbed the dangerous lightning mountains, passed the god of lightning's trials, and obtained the lightning staff. Lastly, she ventured into the deep underground caves, defeated the underworld guards, and obtained the stone of life. The girl combined all five artifacts, defeated the dark sorcerer, and saved the world.",
-    "prompt_display": "一个勇敢的年轻女孩踏上了一次冒险之旅，寻找五件古代神器。首先，她穿越了荒凉的沙漠，在一只巨大的沙漠龟的帮助下找到了无尽水瓶。接着，她来到古老的图书馆，解开了守护灵的谜题，获得了永恒之书。她进入神秘的森林，与巨兽搏斗，赢得了森林之心。然后，她攀登危险的雷电山，通过了雷神的试炼，得到了雷电法杖。最后，她深入地下洞穴，击败了冥界守卫，获得了生命之石。女孩将五件神器结合起来，打败了黑暗巫师，拯救了世界",
-    "sample_index": 2,
-    "seed": 2100081,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0082",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "一个小女孩收到了一份神秘的礼物——古老的时间钥匙。她用这把钥匙打开了一扇封闭的门，进入了时间屋。第一天，她发现了一个房间，里面满是书，每本书都有不同的故事。第二天，她被带到一个充满奇异气味的古老厨房，一位善良的女巫教她制作可以改变过去的魔法饼干。第三天，她发现了一面镜子，镜中的自己看起来完全不同，甚至无法辨认。第四天，她在时间屋的秘密花园里种下了一颗种子，奇迹般地，它在一夜之间长成了一棵大树。最后，她发现自己一直生活在一个不受时间影响的世界里，而时间屋才是她真正的家",
-    "prompt_eval_en": "A little girl received a mysterious gift—the ancient time key. She used the key to open a sealed door and entered the time house. On the first day, she found a room filled with books, each with a different story. On the second day, she was taken to an ancient kitchen filled with strange smells, where a kind witch taught her how to make magic cookies that could change the past. On the third day, she found a mirror where her reflection looked completely different, even unrecognizable. On the fourth day, she planted a seed in the secret garden of the time house, and miraculously, it grew into a huge tree overnight. Finally, she discovered that she had always been living in a world unaffected by time, and the time house was her true home.",
-    "prompt_display": "一个小女孩收到了一份神秘的礼物——古老的时间钥匙。她用这把钥匙打开了一扇封闭的门，进入了时间屋。第一天，她发现了一个房间，里面满是书，每本书都有不同的故事。第二天，她被带到一个充满奇异气味的古老厨房，一位善良的女巫教她制作可以改变过去的魔法饼干。第三天，她发现了一面镜子，镜中的自己看起来完全不同，甚至无法辨认。第四天，她在时间屋的秘密花园里种下了一颗种子，奇迹般地，它在一夜之间长成了一棵大树。最后，她发现自己一直生活在一个不受时间影响的世界里，而时间屋才是她真正的家",
-    "sample_index": 0,
-    "seed": 2100082,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0083",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "一个小女孩收到了一份神秘的礼物——古老的时间钥匙。她用这把钥匙打开了一扇封闭的门，进入了时间屋。第一天，她发现了一个房间，里面满是书，每本书都有不同的故事。第二天，她被带到一个充满奇异气味的古老厨房，一位善良的女巫教她制作可以改变过去的魔法饼干。第三天，她发现了一面镜子，镜中的自己看起来完全不同，甚至无法辨认。第四天，她在时间屋的秘密花园里种下了一颗种子，奇迹般地，它在一夜之间长成了一棵大树。最后，她发现自己一直生活在一个不受时间影响的世界里，而时间屋才是她真正的家",
-    "prompt_eval_en": "A little girl received a mysterious gift—the ancient time key. She used the key to open a sealed door and entered the time house. On the first day, she found a room filled with books, each with a different story. On the second day, she was taken to an ancient kitchen filled with strange smells, where a kind witch taught her how to make magic cookies that could change the past. On the third day, she found a mirror where her reflection looked completely different, even unrecognizable. On the fourth day, she planted a seed in the secret garden of the time house, and miraculously, it grew into a huge tree overnight. Finally, she discovered that she had always been living in a world unaffected by time, and the time house was her true home.",
-    "prompt_display": "一个小女孩收到了一份神秘的礼物——古老的时间钥匙。她用这把钥匙打开了一扇封闭的门，进入了时间屋。第一天，她发现了一个房间，里面满是书，每本书都有不同的故事。第二天，她被带到一个充满奇异气味的古老厨房，一位善良的女巫教她制作可以改变过去的魔法饼干。第三天，她发现了一面镜子，镜中的自己看起来完全不同，甚至无法辨认。第四天，她在时间屋的秘密花园里种下了一颗种子，奇迹般地，它在一夜之间长成了一棵大树。最后，她发现自己一直生活在一个不受时间影响的世界里，而时间屋才是她真正的家",
-    "sample_index": 1,
-    "seed": 2100083,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0084",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "一个小女孩收到了一份神秘的礼物——古老的时间钥匙。她用这把钥匙打开了一扇封闭的门，进入了时间屋。第一天，她发现了一个房间，里面满是书，每本书都有不同的故事。第二天，她被带到一个充满奇异气味的古老厨房，一位善良的女巫教她制作可以改变过去的魔法饼干。第三天，她发现了一面镜子，镜中的自己看起来完全不同，甚至无法辨认。第四天，她在时间屋的秘密花园里种下了一颗种子，奇迹般地，它在一夜之间长成了一棵大树。最后，她发现自己一直生活在一个不受时间影响的世界里，而时间屋才是她真正的家",
-    "prompt_eval_en": "A little girl received a mysterious gift—the ancient time key. She used the key to open a sealed door and entered the time house. On the first day, she found a room filled with books, each with a different story. On the second day, she was taken to an ancient kitchen filled with strange smells, where a kind witch taught her how to make magic cookies that could change the past. On the third day, she found a mirror where her reflection looked completely different, even unrecognizable. On the fourth day, she planted a seed in the secret garden of the time house, and miraculously, it grew into a huge tree overnight. Finally, she discovered that she had always been living in a world unaffected by time, and the time house was her true home.",
-    "prompt_display": "一个小女孩收到了一份神秘的礼物——古老的时间钥匙。她用这把钥匙打开了一扇封闭的门，进入了时间屋。第一天，她发现了一个房间，里面满是书，每本书都有不同的故事。第二天，她被带到一个充满奇异气味的古老厨房，一位善良的女巫教她制作可以改变过去的魔法饼干。第三天，她发现了一面镜子，镜中的自己看起来完全不同，甚至无法辨认。第四天，她在时间屋的秘密花园里种下了一颗种子，奇迹般地，它在一夜之间长成了一棵大树。最后，她发现自己一直生活在一个不受时间影响的世界里，而时间屋才是她真正的家",
-    "sample_index": 2,
-    "seed": 2100084,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0085",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "有一个古老的迷宫，据说任何能够成功逃脱的人都能获得无尽的财富。为了揭开失踪父亲的谜团，一位名叫艾伦的年轻冒险家决定进入迷宫。在第一层，他遇到了一只神秘的猫，猫告诉他迷宫有五层，每一层都考验一个人的智慧和勇气。艾伦成功通过了前两层，但在第三层，他遇到了自己的幻影并迷失了方向。在一次觉醒后，他克服了幻影，成功通过了剩下的两层。最终，艾伦发现迷宫的出口并没有通向财富，而是通向了他家族隐藏秘密的钥匙",
-    "prompt_eval_en": "There was an ancient maze that was said to grant endless wealth to whoever could successfully escape it. To uncover the mystery of his missing father, a young adventurer named Allen decided to enter the maze. On the first level, he met a mysterious cat that told him the maze had five levels, each testing one’s wisdom and courage. Allen successfully passed the first two levels, but on the third level, he encountered an illusion of himself and lost his way. After an awakening moment, he overcame the illusion and successfully passed the remaining two levels. In the end, Allen discovered that the maze’s exit didn’t lead to wealth but to the key to his family’s hidden secrets.",
-    "prompt_display": "有一个古老的迷宫，据说任何能够成功逃脱的人都能获得无尽的财富。为了揭开失踪父亲的谜团，一位名叫艾伦的年轻冒险家决定进入迷宫。在第一层，他遇到了一只神秘的猫，猫告诉他迷宫有五层，每一层都考验一个人的智慧和勇气。艾伦成功通过了前两层，但在第三层，他遇到了自己的幻影并迷失了方向。在一次觉醒后，他克服了幻影，成功通过了剩下的两层。最终，艾伦发现迷宫的出口并没有通向财富，而是通向了他家族隐藏秘密的钥匙",
-    "sample_index": 0,
-    "seed": 2100085,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0086",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "有一个古老的迷宫，据说任何能够成功逃脱的人都能获得无尽的财富。为了揭开失踪父亲的谜团，一位名叫艾伦的年轻冒险家决定进入迷宫。在第一层，他遇到了一只神秘的猫，猫告诉他迷宫有五层，每一层都考验一个人的智慧和勇气。艾伦成功通过了前两层，但在第三层，他遇到了自己的幻影并迷失了方向。在一次觉醒后，他克服了幻影，成功通过了剩下的两层。最终，艾伦发现迷宫的出口并没有通向财富，而是通向了他家族隐藏秘密的钥匙",
-    "prompt_eval_en": "There was an ancient maze that was said to grant endless wealth to whoever could successfully escape it. To uncover the mystery of his missing father, a young adventurer named Allen decided to enter the maze. On the first level, he met a mysterious cat that told him the maze had five levels, each testing one’s wisdom and courage. Allen successfully passed the first two levels, but on the third level, he encountered an illusion of himself and lost his way. After an awakening moment, he overcame the illusion and successfully passed the remaining two levels. In the end, Allen discovered that the maze’s exit didn’t lead to wealth but to the key to his family’s hidden secrets.",
-    "prompt_display": "有一个古老的迷宫，据说任何能够成功逃脱的人都能获得无尽的财富。为了揭开失踪父亲的谜团，一位名叫艾伦的年轻冒险家决定进入迷宫。在第一层，他遇到了一只神秘的猫，猫告诉他迷宫有五层，每一层都考验一个人的智慧和勇气。艾伦成功通过了前两层，但在第三层，他遇到了自己的幻影并迷失了方向。在一次觉醒后，他克服了幻影，成功通过了剩下的两层。最终，艾伦发现迷宫的出口并没有通向财富，而是通向了他家族隐藏秘密的钥匙",
-    "sample_index": 1,
-    "seed": 2100086,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0087",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "有一个古老的迷宫，据说任何能够成功逃脱的人都能获得无尽的财富。为了揭开失踪父亲的谜团，一位名叫艾伦的年轻冒险家决定进入迷宫。在第一层，他遇到了一只神秘的猫，猫告诉他迷宫有五层，每一层都考验一个人的智慧和勇气。艾伦成功通过了前两层，但在第三层，他遇到了自己的幻影并迷失了方向。在一次觉醒后，他克服了幻影，成功通过了剩下的两层。最终，艾伦发现迷宫的出口并没有通向财富，而是通向了他家族隐藏秘密的钥匙",
-    "prompt_eval_en": "There was an ancient maze that was said to grant endless wealth to whoever could successfully escape it. To uncover the mystery of his missing father, a young adventurer named Allen decided to enter the maze. On the first level, he met a mysterious cat that told him the maze had five levels, each testing one’s wisdom and courage. Allen successfully passed the first two levels, but on the third level, he encountered an illusion of himself and lost his way. After an awakening moment, he overcame the illusion and successfully passed the remaining two levels. In the end, Allen discovered that the maze’s exit didn’t lead to wealth but to the key to his family’s hidden secrets.",
-    "prompt_display": "有一个古老的迷宫，据说任何能够成功逃脱的人都能获得无尽的财富。为了揭开失踪父亲的谜团，一位名叫艾伦的年轻冒险家决定进入迷宫。在第一层，他遇到了一只神秘的猫，猫告诉他迷宫有五层，每一层都考验一个人的智慧和勇气。艾伦成功通过了前两层，但在第三层，他遇到了自己的幻影并迷失了方向。在一次觉醒后，他克服了幻影，成功通过了剩下的两层。最终，艾伦发现迷宫的出口并没有通向财富，而是通向了他家族隐藏秘密的钥匙",
-    "sample_index": 2,
-    "seed": 2100087,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0088",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "在一个被遗忘的古老村庄里，所有的钟都停了，时间仿佛静止不动。村民们被困在永恒的闲散状态中。一位年轻的钟表匠名叫丹尼尔，决定找出原因并修复钟楼。他发现钟楼的核心部件被一只巨大的机械鸟偷走了，而这只鸟藏在地下宫殿中。丹尼尔深入宫殿，打怪兽、避陷阱，最终找到了那只鸟并修复了它。通过修复鸟的机制，他恢复了村庄的时间流动。然而，丹尼尔意识到，每次他恢复时间，村庄的一段记忆就会消失。最终，丹尼尔选择牺牲自己的记忆来重启时间，为村民们带来一个新的开始",
-    "prompt_eval_en": "In a forgotten, ancient village, all the clocks had stopped, and time seemed to stand still. The villagers were trapped in a perpetual state of idleness. A young clockmaker named Daniel decided to find the cause and repair the clock tower. He discovered that the heart of the tower’s clock had been stolen by a giant mechanical bird, which hid in an underground palace. Daniel ventured deep into the palace, fighting monsters and avoiding traps, and eventually found the bird and repaired it. By fixing the bird’s mechanism, he restored the flow of time in the village. However, Daniel realized that every time he restored time, a certain memory of the village would be lost. In the end, Daniel chose to sacrifice his own memories to restart time, giving the villagers a new beginning.",
-    "prompt_display": "在一个被遗忘的古老村庄里，所有的钟都停了，时间仿佛静止不动。村民们被困在永恒的闲散状态中。一位年轻的钟表匠名叫丹尼尔，决定找出原因并修复钟楼。他发现钟楼的核心部件被一只巨大的机械鸟偷走了，而这只鸟藏在地下宫殿中。丹尼尔深入宫殿，打怪兽、避陷阱，最终找到了那只鸟并修复了它。通过修复鸟的机制，他恢复了村庄的时间流动。然而，丹尼尔意识到，每次他恢复时间，村庄的一段记忆就会消失。最终，丹尼尔选择牺牲自己的记忆来重启时间，为村民们带来一个新的开始",
-    "sample_index": 0,
-    "seed": 2100088,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0089",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "在一个被遗忘的古老村庄里，所有的钟都停了，时间仿佛静止不动。村民们被困在永恒的闲散状态中。一位年轻的钟表匠名叫丹尼尔，决定找出原因并修复钟楼。他发现钟楼的核心部件被一只巨大的机械鸟偷走了，而这只鸟藏在地下宫殿中。丹尼尔深入宫殿，打怪兽、避陷阱，最终找到了那只鸟并修复了它。通过修复鸟的机制，他恢复了村庄的时间流动。然而，丹尼尔意识到，每次他恢复时间，村庄的一段记忆就会消失。最终，丹尼尔选择牺牲自己的记忆来重启时间，为村民们带来一个新的开始",
-    "prompt_eval_en": "In a forgotten, ancient village, all the clocks had stopped, and time seemed to stand still. The villagers were trapped in a perpetual state of idleness. A young clockmaker named Daniel decided to find the cause and repair the clock tower. He discovered that the heart of the tower’s clock had been stolen by a giant mechanical bird, which hid in an underground palace. Daniel ventured deep into the palace, fighting monsters and avoiding traps, and eventually found the bird and repaired it. By fixing the bird’s mechanism, he restored the flow of time in the village. However, Daniel realized that every time he restored time, a certain memory of the village would be lost. In the end, Daniel chose to sacrifice his own memories to restart time, giving the villagers a new beginning.",
-    "prompt_display": "在一个被遗忘的古老村庄里，所有的钟都停了，时间仿佛静止不动。村民们被困在永恒的闲散状态中。一位年轻的钟表匠名叫丹尼尔，决定找出原因并修复钟楼。他发现钟楼的核心部件被一只巨大的机械鸟偷走了，而这只鸟藏在地下宫殿中。丹尼尔深入宫殿，打怪兽、避陷阱，最终找到了那只鸟并修复了它。通过修复鸟的机制，他恢复了村庄的时间流动。然而，丹尼尔意识到，每次他恢复时间，村庄的一段记忆就会消失。最终，丹尼尔选择牺牲自己的记忆来重启时间，为村民们带来一个新的开始",
-    "sample_index": 1,
-    "seed": 2100089,
-    "duration": 10,
-    "fps": 25,
-    "num_frames": 250,
-    "width": 1280,
-    "height": 720
-  },
-  {
-    "case_id": "t2v-0090",
-    "dimension": [
-      "Complex_Plot"
-    ],
-    "prompt_input": "在一个被遗忘的古老村庄里，所有的钟都停了，时间仿佛静止不动。村民们被困在永恒的闲散状态中。一位年轻的钟表匠名叫丹尼尔，决定找出原因并修复钟楼。他发现钟楼的核心部件被一只巨大的机械鸟偷走了，而这只鸟藏在地下宫殿中。丹尼尔深入宫殿，打怪兽、避陷阱，最终找到了那只鸟并修复了它。通过修复鸟的机制，他恢复了村庄的时间流动。然而，丹尼尔意识到，每次他恢复时间，村庄的一段记忆就会消失。最终，丹尼尔选择牺牲自己的记忆来重启时间，为村民们带来一个新的开始",
-    "prompt_eval_en": "In a forgotten, ancient village, all the clocks had stopped, and time seemed to stand still. The villagers were trapped in a perpetual state of idleness. A young clockmaker named Daniel decided to find the cause and repair the clock tower. He discovered that the heart of the tower’s clock had been stolen by a giant mechanical bird, which hid in an underground palace. Daniel ventured deep into the palace, fighting monsters and avoiding traps, and eventually found the bird and repaired it. By fixing the bird’s mechanism, he restored the flow of time in the village. However, Daniel realized that every time he restored time, a certain memory of the village would be lost. In the end, Daniel chose to sacrifice his own memories to restart time, giving the villagers a new beginning.",
-    "prompt_display": "在一个被遗忘的古老村庄里，所有的钟都停了，时间仿佛静止不动。村民们被困在永恒的闲散状态中。一位年轻的钟表匠名叫丹尼尔，决定找出原因并修复钟楼。他发现钟楼的核心部件被一只巨大的机械鸟偷走了，而这只鸟藏在地下宫殿中。丹尼尔深入宫殿，打怪兽、避陷阱，最终找到了那只鸟并修复了它。通过修复鸟的机制，他恢复了村庄的时间流动。然而，丹尼尔意识到，每次他恢复时间，村庄的一段记忆就会消失。最终，丹尼尔选择牺牲自己的记忆来重启时间，为村民们带来一个新的开始",
-    "sample_index": 2,
-    "seed": 2100090,
     "duration": 10,
     "fps": 25,
     "num_frames": 250,
